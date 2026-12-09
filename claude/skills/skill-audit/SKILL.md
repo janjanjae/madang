@@ -85,7 +85,8 @@ ls {프로젝트 루트}/.claude/skills/ {프로젝트 루트}/.claude/commands/
 
 1. `~/.claude/REGISTRY.md` 갱신 (스캔 일자 명기)
 2. 팀 배정 변화가 있으면 `claude/skills/teamleader/skill-guide.md` 표도 동기화
-3. 레포 파일(skill-guide 등) 변경분만 레포에 커밋 (REGISTRY는 개인 로컬 — 커밋 대상 아님)
+3. 레포 파일(skill-guide 등) 변경분은 이 레포에 커밋
+4. **REGISTRY가 있는 레포에도 커밋하고 기본 브랜치(main)까지 반영해야 audit이 끝난다.** REGISTRY가 개인 동기화 레포에 있으면(`~/.claude/REGISTRY.md`가 심링크) 그 레포 규칙대로 커밋·반영한다. 작업 브랜치에만 남기면 다음 audit과 다른 기기가 옛 목록을 본다 — 결과가 브랜치에 한 달 묻힌 사례가 있다
 
 ## 가드레일
 
